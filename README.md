@@ -2,7 +2,7 @@
 
 Je conçois de petites automatisations fiables **dans le Gmail et le Google Sheets de mes clients** : relance des devis, factures fournisseurs prêtes pour le comptable, demandes d'avis Google après chantier. Pas de nouveau logiciel à apprendre, les données restent chez le client.
 
-**Site :** [halkinwork.github.io](https://halkinwork.github.io) · **Démo (1 min) :** [Devis sans oubli](https://youtu.be/vUhu5K_jcNg) · **Contact :** [roman.halkin.d@gmail.com](mailto:roman.halkin.d@gmail.com) · Île-de-France
+**Site :** [halkinwork.github.io](https://halkinwork.github.io) · **Démo (1 min) :** [Devis sans oubli](https://youtu.be/WaST0VTXPJA) · **Contact :** [roman.halkin.d@gmail.com](mailto:roman.halkin.d@gmail.com) · Île-de-France
 
 | Outil | Ce qu'il fait |
 |---|---|
