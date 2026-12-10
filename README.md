@@ -1,6 +1,6 @@
 # Roman Halkin
 
-Étudiant en architecture à l'ENSA Paris-Est (licence, L2), basé à Champs-sur-Marne (77). Je fabrique des maquettes à l'atelier, et des outils qui automatisent le reste.
+Étudiant en architecture à l'ENSA Paris-Est (licence, L2), basé à Champs-sur-Marne (77). Je travaille sur Photoshop, InDesign, AutoCAD et Rhino, et je conçois des outils qui automatisent le reste.
 
 ## Projets
 
@@ -11,4 +11,4 @@
 
 [halkinwork.github.io](https://halkinwork.github.io) (CV, projets) · [roman.halkin.d@gmail.com](mailto:roman.halkin.d@gmail.com) · 07 62 23 20 25
 
-<sub>EN: architecture student at ENSA Paris-Est. I build models in the workshop, and tools that automate the rest. French, English, Ukrainian, Russian.</sub>
+<sub>EN: architecture student at ENSA Paris-Est. I work in Photoshop, InDesign, AutoCAD and Rhino, and build tools that automate the rest. French, English, Ukrainian, Russian.</sub>
