@@ -4,7 +4,7 @@
 
 ## Projets
 
-- **[Devis Sans Oublie](https://devis-sans-oublie.github.io)** : relance automatique des devis des artisans du bâtiment (accusé de réception, relances à J+3 et J+7), directement dans Gmail et Google Sheets. → [github.com/devis-sans-oublie](https://github.com/devis-sans-oublie)
+- **[Devis Sans Oubli](https://devis-sans-oublie.github.io)** : relance automatique des devis des artisans du bâtiment (accusé de réception, relances à J+3 et J+7), directement dans Gmail et Google Sheets. → [github.com/devis-sans-oublie](https://github.com/devis-sans-oublie)
 - **[Unseen Numbers](https://www.youtube.com/@UnseenNumberss)** : chaîne YouTube en anglais, des chiffres et des idées expliqués en animation réalisée entièrement en code.
 
 ## Contact
