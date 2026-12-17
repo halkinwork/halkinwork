@@ -4,7 +4,7 @@ Architecture student at ENSA Paris-Est (L2), based in Champs-sur-Marne, France. 
 
 ## Projects
 
-- **[Devis Sans Oubli](https://devis-sans-oublie.github.io)**: automatic quote follow-ups for building tradespeople (acknowledgement, reminders at D+3 and D+7) inside Gmail and Google Sheets (French-language product). → [github.com/devis-sans-oublie](https://github.com/devis-sans-oublie)
+- **[Devis Sans Oubli](https://devis-sans-oubli.github.io)**: automatic quote follow-ups for building tradespeople (acknowledgement, reminders at D+3 and D+7) inside Gmail and Google Sheets (French-language product). → [github.com/devis-sans-oubli](https://github.com/devis-sans-oubli)
 - **[Unseen Numbers](https://www.youtube.com/@UnseenNumberss)**: English-language YouTube channel explaining numbers and ideas with animation made entirely in code.
 
 ## Contact
