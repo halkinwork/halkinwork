@@ -1,8 +1,8 @@
 # Roman Halkin
 
-**Étudiant en architecture (L2) à l'ENSA Paris-Est, je cherche un stage d'un mois en agence.** AutoCAD, Rhino, InDesign, Photoshop, maquette et découpe laser ; moniteur à l'atelier maquette et laser de l'école. Champs-sur-Marne (77). [CV (PDF)](https://halkinwork.github.io/Roman_Halkin_CV_FR.pdf) · [Site](https://halkinwork.github.io)
+**Étudiant en architecture (L2) à l'ENSA Paris-Est.** AutoCAD, Rhino, InDesign, Photoshop, maquette et découpe laser ; moniteur à l'atelier maquette et laser de l'école. Champs-sur-Marne (77). [CV (PDF)](https://halkinwork.github.io/Roman_Halkin_CV_FR.pdf) · [Site](https://halkinwork.github.io)
 
-*English:* second-year architecture student at ENSA Paris-Est, looking for a one-month internship in an architecture practice. Model-making and laser-cutting workshop monitor. French, English, Ukrainian, Russian. [CV (PDF)](https://halkinwork.github.io/Roman_Halkin_CV_EN.pdf)
+*English:* second-year architecture student at ENSA Paris-Est. Model-making and laser-cutting workshop monitor. French, English, Ukrainian, Russian. [CV (PDF)](https://halkinwork.github.io/Roman_Halkin_CV_EN.pdf)
 
 ## School projects
 
